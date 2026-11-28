@@ -26,8 +26,8 @@ catalog:
   drizzle-kit: 0.31.11
   # 型
   typescript: 5.9.3
-  "@types/node": 24.19.2
-  "@types/react": 19.3.0
+  "@types/node": 24.19.4
+  "@types/react": 19.3.3
   "@types/react-dom": 19.3.0
   # lint
   eslint: 9.39.5
@@ -39,7 +39,7 @@ catalog:
   jsdom: 31.0.1
   "@testing-library/jest-dom": 7.0.1
   "@testing-library/react": 16.3.3
-  "@testing-library/user-event": 14.6.10
+  "@testing-library/user-event": 14.6.13
   # スクリプトの実行
   tsx: 4.23.15
 
