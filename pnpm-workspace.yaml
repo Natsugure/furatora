@@ -9,9 +9,9 @@ packages:
 # 1つのパッケージでしか使わない依存と peerDependencies は、ここに入れない。
 catalog:
   # フレームワーク
-  next: 16.4.6
+  next: 16.5.0
   # web だけで使うが、next と同じ版にそろえるため一緒に置く
-  "@next/third-parties": 16.4.6
+  "@next/third-parties": 16.5.0
   react: 19.3.1
   react-dom: 19.3.1
   "@mantine/core": 8.3.18
@@ -26,20 +26,20 @@ catalog:
   drizzle-kit: 0.31.11
   # 型
   typescript: 5.9.3
-  "@types/node": 24.19.2
-  "@types/react": 19.3.0
+  "@types/node": 24.19.4
+  "@types/react": 19.3.3
   "@types/react-dom": 19.3.0
   # lint
   eslint: 9.39.5
   # next と同じ版にそろえる
-  eslint-config-next: 16.4.6
+  eslint-config-next: 16.5.0
   # テスト
   vitest: 4.1.12
   "@vitejs/plugin-react": 5.2.0
   jsdom: 31.0.1
   "@testing-library/jest-dom": 7.0.1
   "@testing-library/react": 16.3.3
-  "@testing-library/user-event": 14.6.10
+  "@testing-library/user-event": 14.6.14
   # スクリプトの実行
   tsx: 4.23.15
 
