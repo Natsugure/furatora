@@ -17,7 +17,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "catalog:",
     "@types/node": "catalog:",
-    "@types/papaparse": "5.5.2",
+    "@types/papaparse": "5.5.3",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@types/ws": "8.18.2",
@@ -26,10 +26,10 @@
     "eslint": "catalog:",
     "eslint-config-next": "catalog:",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.7.0",
     "tailwindcss": "catalog:",
     "tsx": "catalog:",
-    "turbo": "2.11.13",
+    "turbo": "2.11.16",
     "typescript": "catalog:"
   },
   "packageManager": "pnpm@10.34.9",
